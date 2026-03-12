@@ -1,0 +1,16 @@
+.hero{
+background-image: url('../images/banner.jpg');
+background-size: cover;
+background-position: center;
+padding:120px 0;
+}
+
+.hero h1{
+font-size:48px;
+font-weight:bold;
+}
+
+.card img{
+height:300px;
+object-fit:cover;
+}
